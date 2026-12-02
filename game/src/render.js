@@ -305,7 +305,6 @@ function drawCalendar(ctx, state) {
     }
     text(ctx, String(d), cx + cellW / 2, startY + 14, 10, d === state.day ? '#ffffff' : '#2d2a1e', '700', 'center');
   }
-  text(ctx, 'SEASON CALENDAR', startX + 28 * 19, startY + 14, 10, '#6b6350', '700');
 }
 
 function drawTopBar(ctx, state) {
